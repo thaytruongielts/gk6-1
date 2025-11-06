@@ -1,0 +1,5 @@
+{
+  "name": "6th Grade English Exam",
+  "description": "An interactive web application that provides a sample 6th-grade English entrance exam. Users can take the test and receive a score out of 10 based on their performance.",
+  "requestFramePermissions": []
+}
